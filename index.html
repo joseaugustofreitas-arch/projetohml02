@@ -102,6 +102,9 @@
             grid-column: 2;
             min-width: 0;
         }
+        .layout-conteudo > section:not(.navegacao) {
+            grid-column: 2;
+        }
         .navegacao > h3,
         .quiz h3 {
             margin: 15px 0;
@@ -238,6 +241,21 @@
             padding: 10px;
             border: 1px solid #cebf3e;
         }
+        .ciclo:not(.red):not(.green):not(.blue) {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+        }
+        .ciclored h2{
+            color: #ff0000;
+        }
+        .ciclogreen h2{
+            color: #2bff00;
+        }
+        .cicloblue h2{
+            color: #0000ff;
+        }
     </style>
 </head>
 <body>
@@ -346,6 +364,70 @@
                     <div><span><strong>Dados</span> que o usuário está autenticado</strong></div>
                     <div><span><strong>Quando</span> ele acessa o painel principal</strong></div>
                     <div><span><strong>Então</span> ele deve ver o resumo das suas atividades</strong></div>
+                </div>
+            </section>
+            <section>
+                <article class="tdd">
+                    <h2>4. Test-Driven Development (TDD)</h2>
+                    <p>TDD é uma abordagem de desenvolvimento onde os testes são escritos antes do código funcional. O ciclo "Red-Green-Refactor" garante que o código atenda aos requisitos e seja de alta qualidade.</p>
+                </article>
+                <div class="ciclo">
+                    <div class="ciclored">
+                        <h2>Red</h2>
+                        <p>Escreva um teste que falha.</p>
+                    </div>
+                    <span class="arrow">→</span>
+                    <div class="ciclogreen">
+                        <h2>Green</h2>
+                        <p>Escreva o código mínimo para passar no teste.</p>
+                    </div>
+                    <span class="arrow">→</span>
+                    <div class="cicloblue">
+                        <h2>Refactor</h2>
+                        <p>Melhore o código mantendo os testes passando.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="metricas">
+                <h2>5. Métricas e Benefícios da Adoção</h2>
+
+                <div class="tabela">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Métrica</th>
+                                <th>Sem Metodologias</th>
+                                <th>Com Metodologias</th>
+                                <th>Melhoria</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Taxa de Entrega</td>
+                                    <td>45%</td>
+                                    <td>92%</td>
+                                    <td class="melhoria">↑ 104%</td>
+                                </tr>
+                            <tr>
+                                <td>Defeitos em Produção</td>
+                                <td>28%</td>
+                                <td>5%</td>
+                                <td class="melhoria">↓ 82%</td>
+                            </tr>
+                            <tr>
+                                <td>Satisfação do Cliente</td>
+                                <td>65%</td>
+                                <td>96%</td>
+                                <td class="melhoria">↑ 48%</td>
+                            </tr>
+                            <tr>
+                                <td>Tempo de Reunião</td>
+                                <td>14 dias</td>
+                                <td>3 dias</td>
+                                <td class="melhoria">↓ 79%</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </section>
 
