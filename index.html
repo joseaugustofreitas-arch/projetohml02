@@ -176,7 +176,7 @@
             padding: 10px;
             width: 220px;
             color: #000000;
-            border: 1px solid #1a1212;
+            border: 1px solid#0da9b4;
         }
         .card2 {
             background-color: #fdfcfc;
@@ -184,7 +184,7 @@
             padding: 10px;
             width: 220px;
             color: #000000;
-            border: 1px solid #1a1212;
+            border: 1px solid #0da9b4;
         }
           .card3 {
             background-color: #fdfcfc;
@@ -192,12 +192,11 @@
             padding: 10px;
             width: 220px;
             color: #000000;
-            border: 1px solid #1a1212;
+            border: 1px solid#0da9b4 ;
         }
         .conteudo-secundario  {
             margin: 15px 0;
             padding: 20px;
-            border: 1px solid #332b2b;
             background-color: #ffffff;
             width: 780px;
             height: 280px;
@@ -241,9 +240,22 @@
             padding: 10px;
             border: 1px solid #cebf3e;
         }
+        .tabela {
+            display: flex;
+            justify-content: center;
+        }
+        .tabela table {
+            border-spacing: 20px 0;
+        }
+        .lista {
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
         .ciclo:not(.red):not(.green):not(.blue) {
             display: flex;
-            flex-direction: row;
+            flex-direction: row;    
             align-items: center;
             gap: 12px;
         }
@@ -390,11 +402,10 @@
             </section>
             <section class="metricas">
                 <h2>5. Métricas e Benefícios da Adoção</h2>
-
                 <div class="tabela">
                     <table>
                         <thead>
-                            <tr>
+                            <tr style="background-color: #0077ff;">
                                 <th>Métrica</th>
                                 <th>Sem Metodologias</th>
                                 <th>Com Metodologias</th>
@@ -406,31 +417,70 @@
                                 <td>Taxa de Entrega</td>
                                     <td>45%</td>
                                     <td>92%</td>
-                                    <td class="melhoria">↑ 104%</td>
+                                    <td class="melhoria" style="color: #2bff00;">↑ 104%</td>
                                 </tr>
                             <tr>
                                 <td>Defeitos em Produção</td>
                                 <td>28%</td>
                                 <td>5%</td>
-                                <td class="melhoria">↓ 82%</td>
+                                <td class="melhoria" style="color: #ff0000;">↓ 82%</td>
                             </tr>
                             <tr>
                                 <td>Satisfação do Cliente</td>
                                 <td>65%</td>
                                 <td>96%</td>
-                                <td class="melhoria">↑ 48%</td>
+                                <td class="melhoria" style="color: #2bff00;">↑ 48%</td>
                             </tr>
                             <tr>
                                 <td>Tempo de Reunião</td>
                                 <td>14 dias</td>
                                 <td>3 dias</td>
-                                <td class="melhoria">↓ 79%</td>
+                                <td class="melhoria" style="color: #ff0000;">↓ 79%</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
+            <section id="duvidasfrequentes" class="secao">
+                <div class="conteudo">
+    
+                    <header class="cabecalho">
+                        <span class="indicador"></span>
+                        <h2>6. Dúvidas Frequentes</h2>
+                    </header>
 
+                    <div class="lista">
+                        <details>
+                            <summary>Qual a diferença entre Scrum e XP?</summary>
+                            <p>O Scrum foca na gestão do projeto e no ritmo de entregas por meio de ciclos curtos chamados sprints, enquanto o XP (Extreme Programming) foca nas práticas técnicas de engenharia de software e na qualidade do código.</p>
+                        </details>
+
+                        <details>
+                            <summary>Posso usar BDD sem TDD?</summary>
+                            <p>Sim, você pode usar BDD (Behavior-Driven Development) sem usar TDD (Test-Driven Development). Eles não são mutuamente exclusivos e atuam em níveis diferentes do desenvolvimento de software.</p>
+                        </details>
+
+                        <details>
+                            <summary>Por que o TDD melhora a qualidade?</summary>
+                            <p>O TDD (Test-Driven Development) melhora a qualidade do software porque obriga a definir o comportamento esperado antes de escrever o código de produção, reduzindo falhas precoces e incentivando um design mais limpo e modular.</p>
+                        </details>
+
+                        <details>
+                            <summary>Essas metodologias funcionam juntas?</summary>
+                            <p>Eles atuam em níveis complementares do desenvolvimento de software: o BDD define o que o sistema deve fazer do ponto de vista do negócio e do usuário, enquanto o TDD guia como construir cada componente de código com qualidade.</p>
+                        </details>
+
+                        <details>
+                            <summary>Por onde começar?</summary>
+                            <p>Antes de mergulhar em ferramentas complexas de nuvem ou automação, dominar como o código é salvo, ramificado e revisado em equipe evita gargalos e retrabalho. A partir disso, você pode avançar em etapas lógicas.</p>
+                        </details>
+                        <div>
+                            <summary>Se ainda tiver dúvidas, deixe sua pergunta abaixo!</summary>
+                            <textarea rows="6" cols="48" placeholder="Faça sua pergunta aqui..."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </section>
         </div>
     </main>
 </body>
