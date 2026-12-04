@@ -44,6 +44,7 @@
         .section {
             height: 300px;
             display: flex;
+            color: #fdfcfc;
             align-items: center;
             gap: 24px;
             padding: 24px;
@@ -58,27 +59,7 @@
         .section span {
             color: #6220fc;
         }
-        .dominando {
-            font-size: 15px;
-            position: relative;
-            z-index: 2;
-            background-color: #433f9c;
-            border-radius: 8px;
-            width: 200px;
-            height: 120px;
-            color: #e0e0e0;
-        }
-        .camada- {
-            font-size: 15px;
-            position: relative;
-            z-index: 1;
-            background-color: #433f9c;
-            border-radius: 8px;;
-            width: 200px;
-            height: 100px;
-            color: #e0e0e0;
-        }
-        h3 {
+        .h3{
             margin: 15px 20px ;
         }
         .layout-conteudo {
@@ -103,6 +84,8 @@
         .conteudo-secundario {
             grid-column: 2;
             min-width: 0;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .layout-conteudo > section:not(.navegacao) {
             grid-column: 2;
@@ -133,6 +116,22 @@
             display: flex;
             align-items: center;
             gap: 10px;
+        }
+        .dominando{
+            background-color: #215388;
+            color: #fdfcfc;
+            width: 220px;
+            padding: 8px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        .camada{
+            background-color: #215388;
+            color: #fdfcfc;
+            width: 220px;
+            padding: 8px;
+            margin: 10px;
+            border-radius: 10px;
         }
 
         .navegacao img {
@@ -212,7 +211,7 @@
             margin: 15px 0;
             padding: 20px;
             background-color: #ffffff;
-            width: 780px;
+            width: auto;
             height: 280px;
         }
         .engenharia {
@@ -223,8 +222,10 @@
             margin: 15px 0;
             padding: 20px;
             background-color: #ffffff;
-            width: 780px;
+            width: auto;
             height: 240px;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .engenharia h2 {
             grid-column: 1 / -1;
@@ -247,6 +248,8 @@
         .bdd{
             margin: 15px 0;
             padding: 20px;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .bddtab span{
             color: #e40b0b;
@@ -260,10 +263,14 @@
         .tdd{
             margin: 15px 0;
             padding: 20px;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .metricas{
             margin: 15px 0;
             padding: 20px;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .tabela {
             display: flex;
@@ -275,6 +282,8 @@
         .secao {
             margin: 15px 0;
             padding: 20px;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .lista {
             width: 100%;
@@ -319,8 +328,10 @@
             color: #0000ff;
         }
         .form {
-            margin: 15px 0;
+            
             padding:0px 20px 20px;
+            border: solid 1px rgb(77, 73, 73);
+            border-radius: 10px;
         }
         .contact-form{
             padding: 0px 30% 10% ;
@@ -329,7 +340,7 @@
             gap: 10px;
         }
         footer {
-            background-color: #0b1120; /* Azul escuro profundo */
+            background-color: #0b1120;
             color: #94a3b8;
             padding: 60px 8% 30px;
             display: flex;
@@ -461,7 +472,22 @@
         .footer-bottom-links a:hover {
             color: #ffffff;
         }
-    </style>
+        .footer{
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 2fr;
+        }
+        .quiz a{
+            background-color: #0000ff;
+            color: #e0e0e0;
+            border-radius: 10px;
+            width: 100%;
+            height: 8px;
+            padding: 8px;
+        }
+        .logo{
+            background-color:   #0b1120;
+        }
+    </style>    
 </head>
 <body>
     <header class="main-header">
@@ -490,7 +516,7 @@
                     <h3>Dominando Z-index</h3>
                     <p>Aprenda o poder do posicionamento e empilhamento de elementos</p>
                 </article>
-                <article class="camada-">
+                <article class="camada">
                     <h3>Camada inferior</h3>
                     <p>Esta camada está na camada mais baixa</p>
                 </article>
@@ -518,7 +544,7 @@
                     </div>
                 <div class="quiz">
                     <h3>Ação</h3>
-                    <button>Começar Quiz</button>
+                    <a href="https://kahoot.it/">Começar Quiz</a>
                     <img src="livros.webp" alt="Livros">
                     <h3>Aprenda na prática</h3>
                     <p>Domine as metodologias  modernas de desenvolvimento de sofware com exemplos reais e execicios práticos</p>
@@ -530,7 +556,6 @@
                     <h2>1. Planejamento Ágil (Scrum)</h2>
                     <P>O Scrum é um framework ágil para gerenciar projetos complexos, focando em entregas incrementais e colaboração contínua. Ele se baseia em ciclos curtos (Sprints) que permitem adaptação rápida às mudanças e maior transparência para todos.</P>
                     <div class="card-grid">
-                        <!-- card 1  -->
                          <article class="card1">
                             <img src="caderno.jpg" alt="Product Backlog">
                             <h3>Product Backlog</h3>
@@ -568,12 +593,12 @@
                 <article id="bdd" class="bdd">
                     <h2>3. Behavior-Driven Development (BDD)</h2>
                     <p>BDD é uma prática que alinha o desenvolvimento de software com as necessidades do negócio, usando uma linguagem ubíqua. Testes são escritos em linguagem natural, facilitando a comunicação entre desenvolvedores e stakeholders..</p>
+                    <div class="bddtab">
+                        <div><span><strong>Dados</span> que o usuário está autenticado</strong></div>
+                        <div><span><strong>Quando</span> ele acessa o painel principal</strong></div>
+                        <div><span><strong>Então</span> ele deve ver o resumo das suas atividades</strong></div>
+                    </div>
                 </article>
-                <div class="bddtab">
-                    <div><span><strong>Dados</span> que o usuário está autenticado</strong></div>
-                    <div><span><strong>Quando</span> ele acessa o painel principal</strong></div>
-                    <div><span><strong>Então</span> ele deve ver o resumo das suas atividades</strong></div>
-                </div>
             </section>
             <section class="tdd">
                 <article id="tdd" >
@@ -761,13 +786,13 @@
                         <p>Receba conteúdos e novidades exclusivas toda semana.</p>
                         <form class="newsletter-form">
                         <input type="email" placeholder="Seu melhor e-mail" required>
-                        <button type="submit" placeholder="Enviar"><i class="fa-solid fa-chevron-right"></i></button>
+                        <button type="submit" placeholder="Enviar">&gt<i class="fa-solid fa-chevron-right"></i></button>
                         </form>
                     </div>
                 </div>
 
                 <div class="footer-bottom">
-                <p>&copy; 2024 DevMastery EDU. Todos os direitos reservados.</p>
+                <p>&copy; 2026 DevMastery EDU. Todos os direitos reservados.</p>
                     <div class="footer-bottom-links">
                         <a href="#">Política de Privacidade</a>
                         <a href="#">Termos de Uso</a>
